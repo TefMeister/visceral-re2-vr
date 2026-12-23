@@ -6,7 +6,10 @@ weapon handling, manual reloads, hand-pose slide racking and pump action,
 holsters, body IK and posture, and more: the game's guns and body handled
 with your own hands.
 
-> **Status: work in progress. The newest build is 0.4.0 (2026-10-11), the movement and combat
+> **Status (2026-12-23): on hold.** Visceral starts again from the plain game, one Resident Evil at a time: first
+> [Village](https://github.com/TefMeister/visceral-re8-vr), then this one. What follows describes the mod before that.
+>
+> **The newest build is 0.4.0 (2026-10-11), the movement and combat
 > overhaul, on the [Releases page](https://github.com/TefMeister/visceral-re2-vr/releases/latest).** Since then the
 > left hand grips with its fingers, the slide and pump can be worked by hand, and the hands can be
 > tuned per character and gun. In November the mod was rebuilt cleanly, layer by layer, and an
