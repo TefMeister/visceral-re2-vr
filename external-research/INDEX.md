@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty. REFramework quiet: no nightly after 01451 (11-23), no master commits since 11-24. Nothing new.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty. REFramework moved to nightly 01481; **01476 fixes a picture description that had expired before the headset reads it**, a fault every older nightly and the `pd-upscaler` branch carry: see [the Village topic](https://github.com/TefMeister/visceral-re8-vr/blob/main/external-research/topics/2026-12-23-reframework-hands-the-headset-a-dead-picture-description-fixed-in-01476.md). Nothing new for RE2 itself.
+
+_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty. REFramework quiet: no nightly after 01451 (11-23), no master commits since 11-24. Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-11-25 — CHECK-IN.** Inbox empty. Same REFramework `pd-upscaler` 76298bd as Village, so the 11-17 heap-lock deadlock fix (Village topic 2026-11-25) applies here too; pointer in the engine inbox. Nothing RE2-specific upstream._
 
