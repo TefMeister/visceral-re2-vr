@@ -4,6 +4,10 @@
 
 ## Where it stands (2026-12-23)
 
+<!-- where it stands: copied by Lanes from the front page's row; change the row, not this line -->
+**Newest (2026-11-23):** Claire's Matilda: the carried magazine sits in the palm, and the grenade launcher's drum turns by hand (build 220, not yet worn).
+<!-- /where it stands -->
+
 - **On hold.** Visceral starts again from the plain game, one Resident Evil at a time: first
   [Village](https://github.com/TefMeister/visceral-re8-vr), then this one.
 - **The newest download is 0.4.0** (2026-10-11), from before the restart. It is unfinished and may cause motion
