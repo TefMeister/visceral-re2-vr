@@ -2,6 +2,15 @@
 
 **Visceral — RE2 VR** — a flat-to-VR modding project.
 
+## Where it stands (2026-12-23)
+
+- **On hold.** Visceral starts again from the plain game, one Resident Evil at a time: first
+  [Village](https://github.com/TefMeister/visceral-re8-vr), then this one.
+- **The newest download is 0.4.0** (2026-10-11), from before the restart. It is unfinished and may cause motion
+  sickness; see the [Releases page](https://github.com/TefMeister/visceral-re2-vr/releases).
+
+## Folders
+
 Consolidated on 2026-08-30: each folder below used to be one of this project's
 six separate repositories (`visceral-re2-vr-mod`, `-dev-archive`, and so on)
 and carries its full git history.
