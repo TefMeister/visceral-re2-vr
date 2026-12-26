@@ -35,3 +35,4 @@ One line per idea, so nothing is offered twice.
 - 2026-10-24 chosen `re2-visceral--holsters-like-our-re8-mod-same-system-new-hud-d-pad-on-left-thumb-rest` - Holsters like our RE8 mod: same system, new HUD, D-pad on left thumb rest + right stick
 - 2026-10-24 chosen `re2-visceral--reloads-like-our-re8-mod-lg-puts-the-hand-on-the-slide-lt-held-through` - Reloads like our RE8 mod: LG puts the hand on the slide, LT held throughout to rack or pump
 - 2026-10-24 chosen `re2-visceral--title-rain-after-quitting-to-the-main-menu-broke-again` - Title rain after quitting to the main menu broke again
+- 2026-12-26 killed `all-games--left-and-right-handed-profiles` - Left- and right-handed profiles (the ideas page says killed)
