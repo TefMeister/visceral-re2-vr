@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty. REFramework moved to nightly 01481; **01476 fixes a picture description that had expired before the headset reads it**, a fault every older nightly and the `pd-upscaler` branch carry: see [the Village topic](https://github.com/TefMeister/visceral-re8-vr/blob/main/external-research/topics/2026-12-23-reframework-hands-the-headset-a-dead-picture-description-fixed-in-01476.md). Nothing new for RE2 itself.
+**Last `/gr` pass: 2027-01-02, CHECK-IN.** Inbox empty. REFramework moved to nightly 01482 (2026-12-30): a controller that is not an Xbox one (DualShock, DualSense, most Bluetooth ones) stayed dead after a reconnect, in every build since March 2025, ours included; fixed there. No VR, plugin API or Lua API change. See [the Village topic](https://github.com/TefMeister/visceral-re8-vr/blob/main/external-research/topics/2027-01-02-reframework-swallowed-reconnects-of-non-xbox-controllers-fixed-in-01482.md). Nothing new for RE2 itself; nothing else moved. No web search spent.
+
+_Previous: **Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty. REFramework moved to nightly 01481; **01476 fixes a picture description that had expired before the headset reads it**, a fault every older nightly and the `pd-upscaler` branch carry: see [the Village topic](https://github.com/TefMeister/visceral-re8-vr/blob/main/external-research/topics/2026-12-23-reframework-hands-the-headset-a-dead-picture-description-fixed-in-01476.md). Nothing new for RE2 itself._
 
 _Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty. REFramework quiet: no nightly after 01451 (11-23), no master commits since 11-24. Nothing new._
 
